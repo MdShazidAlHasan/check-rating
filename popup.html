@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check Rating Settings</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-root">
+    <header class="popup-header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Check Rating" class="brand-icon" />
+        <div>
+          <h1>Check Rating</h1>
+          <p class="subtitle">Codeforces spoiler control &amp; stats</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">Problem Page</h2>
+
+      <label class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Show tags by default</span>
+          <span class="toggle-desc">Keep problem tags visible on load</span>
+        </div>
+        <input type="checkbox" id="defaultTagsVisible" />
+      </label>
+
+      <label class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Blind practice mode</span>
+          <span class="toggle-desc">Hide rating as ??? until clicked</span>
+        </div>
+        <input type="checkbox" id="blindRatingMode" />
+      </label>
+
+      <label class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Show solve count &amp; points</span>
+          <span class="toggle-desc">Display solved count and problem points</span>
+        </div>
+        <input type="checkbox" id="showProblemStats" />
+      </label>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Problemset Listing</h2>
+
+      <label class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Show tags by default</span>
+          <span class="toggle-desc">Show all row tags on listing pages</span>
+        </div>
+        <input type="checkbox" id="listingDefaultTagsVisible" />
+      </label>
+
+      <label class="toggle-row">
+        <div class="toggle-info">
+          <span class="toggle-label">Hide ratings by default</span>
+          <span class="toggle-desc">Blur rating column until clicked</span>
+        </div>
+        <input type="checkbox" id="listingHideRatings" />
+      </label>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Keyboard Shortcuts</h2>
+      <div class="shortcuts-grid">
+        <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>T</kbd><span>Toggle tags</span></div>
+        <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>R</kbd><span>Toggle rating</span></div>
+        <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>F</kbd><span>Friends standings</span></div>
+      </div>
+    </section>
+
+    <section class="section cache-section">
+      <div class="cache-row">
+        <div>
+          <h2 class="section-title">API Cache</h2>
+          <p id="cache-status" class="cache-status">Checking cache…</p>
+        </div>
+        <button id="refresh-cache-btn" type="button" class="btn-refresh">Refresh</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
